@@ -1,12 +1,12 @@
 
-#PLEASE NOTE I USED AI TO CREATE THIS, I simply just debugged and put in same equations as before from the manual excel DCA which I did myself, the point of this project was to see a python implementation of DCA and the different functions I would use##
+#PLEASE NOTE I USED AI TO CREATE THIS, I simply just debugged and put in the same equations as before from the manual Excel DCA which I did myself, the point of this project was to see a python implementation of DCA and the different functions I would use##
 
 # Decline Curve Analysis on Permian Basin Wells
 
 Python implementation of Arps decline curve analysis (DCA), applied
 to real production data from a Chevron-operated (now Diamondback-operated) lease
-in the Spraberry Trend Area, Midland County, TX. Built as a rebuild/cross-check
-of an initial Excel + Solver version of the same analysis.
+in the Spraberry Trend Area, Midland County, TX. In order to cross-check
+An initial Excel + Solver version of the same analysis.
 
 
 ## What this does
@@ -77,17 +77,16 @@ python main.py
 
 ## Limitations / what I'd improve next
 
-- The fit window (month 14-150) was chosen visually; a more rigorous approach
-  would use a changepoint detection method to identify workover events automatically
-- Only one well is analyzed here; a stronger version would fit a type curve
-  across multiple analogous wells in the same field
+- The fit window (month 14-150) was chosen visually; a more sound approach
+  would use a detection method to identify workover events automatically
+- Only one well is analyzed here; a better version would fit a type curve
+  across multiple like wells in the same field
 - The terminal decline rate (6%/year) is a reasonable industry-typical
   assumption, not something derived from this specific well's data
-- Arps decline curve analysis is empirical, not physics-based -- it fits
+- Arps decline curve analysis is empirical, not physics-based. Meaning: it fits
   patterns in past behavior and does not model actual reservoir physics
-  (pressure, flow regime, etc.). It is known to over-predict EUR in early-time
-  transient flow (particularly relevant for unconventional/shale wells, less so
-  for this conventional vertical well already in boundary-dominated flow)
+  (pressure, flow regime, etc.). It is known to over-predict EUR in during
+  transient flow (especially for shale wells, less for this conventional vertical well in boundary-dominated flow)
 
 ## Data source
 
